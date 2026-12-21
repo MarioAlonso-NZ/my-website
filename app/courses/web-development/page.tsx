@@ -69,7 +69,7 @@ export default function DataScienceCoursePage() {
                                     >
                                         <div className="flex items-center space-x-3">
                                             <span className="text-emerald-400 font-mono font-bold text-lg">1.1.</span>
-                                            <span className="font-semibold text-white text-lg"></span>
+                                            <span className="font-semibold text-white text-lg">CORS - how it works</span>
                                         </div>
                                         <span className="text-slate-400 text-sm transform transition-transform duration-200" style={{ transform: isWebDevOpen ? 'rotate(180deg)' : 'rotate(0deg)' }}>
                                             ▼
@@ -93,8 +93,8 @@ export default function DataScienceCoursePage() {
                                             className="w-full px-5 py-4 flex items-center justify-between text-left hover:bg-slate-800/40 transition"
                                         >
                                             <div className="flex items-center space-x-3">
-                                                <span className="text-emerald-400 font-mono font-bold text-lg">1.1.</span>
-                                                <span className="font-semibold text-white text-lg"></span>
+                                                <span className="text-emerald-400 font-mono font-bold text-lg">1.2.</span>
+                                                <span className="font-semibold text-white text-lg">CORS purpose</span>
                                             </div>
                                             <span className="text-slate-400 text-sm transform transition-transform duration-200" style={{ transform: isQuizOpen ? 'rotate(180deg)' : 'rotate(0deg)' }}>
                                                 ▼

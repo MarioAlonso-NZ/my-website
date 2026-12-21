@@ -98,10 +98,8 @@ export default function ReactIntroPage() {
         <h1 className="text-4xl font-extrabold mt-3 tracking-tight">React setState & The Asynchrony Trap</h1>
         <p className="text-slate-400 text-sm mt-1">An interactive visual essay inspired by Sam Who's deep dives.</p>
       </div>
-
-      <article className="space-y-10 text-slate-300 leading-relaxed">
-        
-        {/* Bloque de código con la función y los estados declarados */}
+      Ups, still on progress...
+      {/* <article className="space-y-10 text-slate-300 leading-relaxed">
         <section>
           <h2 className="text-2xl font-bold text-white mb-4"># Declaración y Manejo de Estados Múltiples</h2>
           <p className="mb-4">
@@ -125,7 +123,6 @@ function handleTyping(e) {
           </pre>
         </section>
 
-        {/* Sección Interactiva */}
         <section className="bg-slate-900 border border-slate-800 rounded-3xl p-8 shadow-2xl text-center">
           <p className="text-sm text-slate-400 mb-6 max-w-lg mx-auto">
             Escribe en el campo de texto y observa cómo conviven ambos estados y por qué separar la lógica del input genera desfases si intentas leer el estado inmediatamente.
@@ -146,7 +143,6 @@ function handleTyping(e) {
             </button>
           </div>
 
-          {/* Input de pruebas */}
           <div className="max-w-md mx-auto text-left bg-slate-950 p-6 rounded-2xl border border-slate-800">
             <label className="block text-xs font-mono text-slate-400 mb-2">Live Playground Input:</label>
             <input
@@ -158,7 +154,6 @@ function handleTyping(e) {
             />
           </div>
 
-          {/* Logs */}
           <div className="max-w-md mx-auto mt-6 text-left">
             <div className="text-xs font-mono text-slate-400 mb-2">Render Cycle Console Log:</div>
             <div className="bg-slate-950 p-4 rounded-xl border border-slate-800 font-mono text-xs space-y-1.5 max-h-40 overflow-y-auto">
@@ -173,7 +168,7 @@ function handleTyping(e) {
 
       </article>
 
-      <CareerMap />
+      <CareerMap /> */}
     </main>
   );
 }
