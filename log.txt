@@ -1,0 +1,266 @@
+app/courses/data-science/components/matplotlib-part2/ClusteredBarCharts.tsx:192: trailing whitespace.
++VClass                             
+app/courses/data-science/components/matplotlib/AbsoluteVsRelativeFrequency.tsx:12: trailing whitespace.
++      
+app/courses/data-science/components/matplotlib/AbsoluteVsRelativeFrequency.tsx:50: trailing whitespace.
++          <button 
+app/courses/data-science/components/matplotlib/AbsoluteVsRelativeFrequency.tsx:53: trailing whitespace.
++              activeTab === 'melt' 
+app/courses/data-science/components/matplotlib/AbsoluteVsRelativeFrequency.tsx:54: trailing whitespace.
++                ? 'border-b-2 border-emerald-500 text-emerald-400 bg-slate-900' 
+app/courses/data-science/components/matplotlib/AbsoluteVsRelativeFrequency.tsx:60: trailing whitespace.
++          <button 
+app/courses/data-science/components/matplotlib/AbsoluteVsRelativeFrequency.tsx:63: trailing whitespace.
++              activeTab === 'proportions' 
+app/courses/data-science/components/matplotlib/AbsoluteVsRelativeFrequency.tsx:64: trailing whitespace.
++                ? 'border-b-2 border-cyan-500 text-cyan-400 bg-slate-900' 
+app/courses/data-science/components/matplotlib/AbsoluteVsRelativeFrequency.tsx:70: trailing whitespace.
++          <button 
+app/courses/data-science/components/matplotlib/AbsoluteVsRelativeFrequency.tsx:73: trailing whitespace.
++              activeTab === 'horizontal-text' 
+app/courses/data-science/components/matplotlib/AbsoluteVsRelativeFrequency.tsx:74: trailing whitespace.
++                ? 'border-b-2 border-purple-500 text-purple-400 bg-slate-900' 
+app/courses/data-science/components/matplotlib/AbsoluteVsRelativeFrequency.tsx:80: trailing whitespace.
++          <button 
+app/courses/data-science/components/matplotlib/AbsoluteVsRelativeFrequency.tsx:83: trailing whitespace.
++              activeTab === 'vertical-text' 
+app/courses/data-science/components/matplotlib/AbsoluteVsRelativeFrequency.tsx:84: trailing whitespace.
++                ? 'border-b-2 border-amber-500 text-amber-400 bg-slate-900' 
+app/courses/data-science/components/matplotlib/AbsoluteVsRelativeFrequency.tsx:94: trailing whitespace.
++          
+app/courses/data-science/components/matplotlib/BarCharts.tsx:12: trailing whitespace.
++      
+app/courses/data-science/components/matplotlib/BarCharts.tsx:50: trailing whitespace.
++          <button 
+app/courses/data-science/components/matplotlib/BarCharts.tsx:53: trailing whitespace.
++              activeTab === 'seaborn' 
+app/courses/data-science/components/matplotlib/BarCharts.tsx:54: trailing whitespace.
++                ? 'border-b-2 border-emerald-500 text-emerald-400 bg-slate-900' 
+app/courses/data-science/components/matplotlib/BarCharts.tsx:60: trailing whitespace.
++          <button 
+app/courses/data-science/components/matplotlib/BarCharts.tsx:63: trailing whitespace.
++              activeTab === 'matplotlib' 
+app/courses/data-science/components/matplotlib/BarCharts.tsx:64: trailing whitespace.
++                ? 'border-b-2 border-cyan-500 text-cyan-400 bg-slate-900' 
+app/courses/data-science/components/matplotlib/BarCharts.tsx:70: trailing whitespace.
++          <button 
+app/courses/data-science/components/matplotlib/BarCharts.tsx:73: trailing whitespace.
++              activeTab === 'ordering' 
+app/courses/data-science/components/matplotlib/BarCharts.tsx:74: trailing whitespace.
++                ? 'border-b-2 border-purple-500 text-purple-400 bg-slate-900' 
+app/courses/data-science/components/matplotlib/BarCharts.tsx:80: trailing whitespace.
++          <button 
+app/courses/data-science/components/matplotlib/BarCharts.tsx:83: trailing whitespace.
++              activeTab === 'labels' 
+app/courses/data-science/components/matplotlib/BarCharts.tsx:84: trailing whitespace.
++                ? 'border-b-2 border-amber-500 text-amber-400 bg-slate-900' 
+app/courses/data-science/components/matplotlib/BarCharts.tsx:94: trailing whitespace.
++          
+app/courses/data-science/components/matplotlib/CountingMissingData.tsx:12: trailing whitespace.
++      
+app/courses/data-science/components/matplotlib/CountingMissingData.tsx:46: trailing whitespace.
++          <button 
+app/courses/data-science/components/matplotlib/CountingMissingData.tsx:49: trailing whitespace.
++              activeTab === 'detect' 
+app/courses/data-science/components/matplotlib/CountingMissingData.tsx:50: trailing whitespace.
++                ? 'border-b-2 border-emerald-500 text-emerald-400 bg-slate-900' 
+app/courses/data-science/components/matplotlib/CountingMissingData.tsx:56: trailing whitespace.
++          <button 
+app/courses/data-science/components/matplotlib/CountingMissingData.tsx:59: trailing whitespace.
++              activeTab === 'prepare' 
+app/courses/data-science/components/matplotlib/CountingMissingData.tsx:60: trailing whitespace.
++                ? 'border-b-2 border-cyan-500 text-cyan-400 bg-slate-900' 
+app/courses/data-science/components/matplotlib/CountingMissingData.tsx:66: trailing whitespace.
++          <button 
+app/courses/data-science/components/matplotlib/CountingMissingData.tsx:69: trailing whitespace.
++              activeTab === 'barplot' 
+app/courses/data-science/components/matplotlib/CountingMissingData.tsx:70: trailing whitespace.
++                ? 'border-b-2 border-purple-500 text-purple-400 bg-slate-900' 
+app/courses/data-science/components/matplotlib/CountingMissingData.tsx:80: trailing whitespace.
++          
+app/courses/data-science/components/matplotlib/IntroToMatplotlib.tsx:12: trailing whitespace.
++      
+app/courses/data-science/components/matplotlib/IntroToMatplotlib.tsx:46: trailing whitespace.
++          <button 
+app/courses/data-science/components/matplotlib/IntroToMatplotlib.tsx:49: trailing whitespace.
++              activeTab === 'overview' 
+app/courses/data-science/components/matplotlib/IntroToMatplotlib.tsx:50: trailing whitespace.
++                ? 'border-b-2 border-emerald-500 text-emerald-400 bg-slate-900' 
+app/courses/data-science/components/matplotlib/IntroToMatplotlib.tsx:56: trailing whitespace.
++          <button 
+app/courses/data-science/components/matplotlib/IntroToMatplotlib.tsx:59: trailing whitespace.
++              activeTab === 'libraries' 
+app/courses/data-science/components/matplotlib/IntroToMatplotlib.tsx:60: trailing whitespace.
++                ? 'border-b-2 border-cyan-500 text-cyan-400 bg-slate-900' 
+app/courses/data-science/components/matplotlib/IntroToMatplotlib.tsx:66: trailing whitespace.
++          <button 
+app/courses/data-science/components/matplotlib/IntroToMatplotlib.tsx:69: trailing whitespace.
++              activeTab === 'tidy' 
+app/courses/data-science/components/matplotlib/IntroToMatplotlib.tsx:70: trailing whitespace.
++                ? 'border-b-2 border-purple-500 text-purple-400 bg-slate-900' 
+app/courses/data-science/components/matplotlib/IntroToMatplotlib.tsx:80: trailing whitespace.
++          
+app/courses/data-science/components/matplotlib/TidyData.tsx:12: trailing whitespace.
++      
+app/courses/data-science/components/matplotlib/TidyData.tsx:46: trailing whitespace.
++          <button 
+app/courses/data-science/components/matplotlib/TidyData.tsx:49: trailing whitespace.
++              activeTab === 'rules' 
+app/courses/data-science/components/matplotlib/TidyData.tsx:50: trailing whitespace.
++                ? 'border-b-2 border-emerald-500 text-emerald-400 bg-slate-900' 
+app/courses/data-science/components/matplotlib/TidyData.tsx:56: trailing whitespace.
++          <button 
+app/courses/data-science/components/matplotlib/TidyData.tsx:59: trailing whitespace.
++              activeTab === 'non-tidy' 
+app/courses/data-science/components/matplotlib/TidyData.tsx:60: trailing whitespace.
++                ? 'border-b-2 border-amber-500 text-amber-400 bg-slate-900' 
+app/courses/data-science/components/matplotlib/TidyData.tsx:66: trailing whitespace.
++          <button 
+app/courses/data-science/components/matplotlib/TidyData.tsx:69: trailing whitespace.
++              activeTab === 'wrangling' 
+app/courses/data-science/components/matplotlib/TidyData.tsx:70: trailing whitespace.
++                ? 'border-b-2 border-purple-500 text-purple-400 bg-slate-900' 
+app/courses/data-science/components/matplotlib/TidyData.tsx:80: trailing whitespace.
++          
+app/courses/data-science/components/pandas/AccessingElementsDataFrames.tsx:12: trailing whitespace.
++      
+app/courses/data-science/components/pandas/AccessingElementsDataFrames.tsx:30: trailing whitespace.
++          <button 
+app/courses/data-science/components/pandas/AccessingElementsDataFrames.tsx:33: trailing whitespace.
++              activeTab === 'access' 
+app/courses/data-science/components/pandas/AccessingElementsDataFrames.tsx:34: trailing whitespace.
++                ? 'border-b-2 border-emerald-500 text-emerald-400 bg-slate-900' 
+app/courses/data-science/components/pandas/AccessingElementsDataFrames.tsx:40: trailing whitespace.
++          <button 
+app/courses/data-science/components/pandas/AccessingElementsDataFrames.tsx:43: trailing whitespace.
++              activeTab === 'add' 
+app/courses/data-science/components/pandas/AccessingElementsDataFrames.tsx:44: trailing whitespace.
++                ? 'border-b-2 border-cyan-500 text-cyan-400 bg-slate-900' 
+app/courses/data-science/components/pandas/AccessingElementsDataFrames.tsx:50: trailing whitespace.
++          <button 
+app/courses/data-science/components/pandas/AccessingElementsDataFrames.tsx:53: trailing whitespace.
++              activeTab === 'delete' 
+app/courses/data-science/components/pandas/AccessingElementsDataFrames.tsx:54: trailing whitespace.
++                ? 'border-b-2 border-purple-500 text-purple-400 bg-slate-900' 
+app/courses/data-science/components/pandas/AccessingElementsDataFrames.tsx:60: trailing whitespace.
++          <button 
+app/courses/data-science/components/pandas/AccessingElementsDataFrames.tsx:63: trailing whitespace.
++              activeTab === 'rename' 
+app/courses/data-science/components/pandas/AccessingElementsDataFrames.tsx:64: trailing whitespace.
++                ? 'border-b-2 border-amber-500 text-amber-400 bg-slate-900' 
+app/courses/data-science/components/pandas/AccessingElementsDataFrames.tsx:74: trailing whitespace.
++          
+app/courses/data-science/components/pandas/DealingWithNaN.tsx:12: trailing whitespace.
++      
+app/courses/data-science/components/pandas/DealingWithNaN.tsx:54: trailing whitespace.
++          <button 
+app/courses/data-science/components/pandas/DealingWithNaN.tsx:57: trailing whitespace.
++              activeTab === 'detect' 
+app/courses/data-science/components/pandas/DealingWithNaN.tsx:58: trailing whitespace.
++                ? 'border-b-2 border-emerald-500 text-emerald-400 bg-slate-900' 
+app/courses/data-science/components/pandas/DealingWithNaN.tsx:64: trailing whitespace.
++          <button 
+app/courses/data-science/components/pandas/DealingWithNaN.tsx:67: trailing whitespace.
++              activeTab === 'drop' 
+app/courses/data-science/components/pandas/DealingWithNaN.tsx:68: trailing whitespace.
++                ? 'border-b-2 border-cyan-500 text-cyan-400 bg-slate-900' 
+app/courses/data-science/components/pandas/DealingWithNaN.tsx:74: trailing whitespace.
++          <button 
+app/courses/data-science/components/pandas/DealingWithNaN.tsx:77: trailing whitespace.
++              activeTab === 'fill' 
+app/courses/data-science/components/pandas/DealingWithNaN.tsx:78: trailing whitespace.
++                ? 'border-b-2 border-purple-500 text-purple-400 bg-slate-900' 
+app/courses/data-science/components/pandas/DealingWithNaN.tsx:84: trailing whitespace.
++          <button 
+app/courses/data-science/components/pandas/DealingWithNaN.tsx:87: trailing whitespace.
++              activeTab === 'interpolate' 
+app/courses/data-science/components/pandas/DealingWithNaN.tsx:88: trailing whitespace.
++                ? 'border-b-2 border-amber-500 text-amber-400 bg-slate-900' 
+app/courses/data-science/components/pandas/DealingWithNaN.tsx:98: trailing whitespace.
++          
+app/courses/data-science/components/pandas/LoadingDataPandasDataFrame.tsx:12: trailing whitespace.
++      
+app/courses/data-science/components/pandas/LoadingDataPandasDataFrame.tsx:50: trailing whitespace.
++          <button 
+app/courses/data-science/components/pandas/LoadingDataPandasDataFrame.tsx:53: trailing whitespace.
++              activeTab === 'load' 
+app/courses/data-science/components/pandas/LoadingDataPandasDataFrame.tsx:54: trailing whitespace.
++                ? 'border-b-2 border-emerald-500 text-emerald-400 bg-slate-900' 
+app/courses/data-science/components/pandas/LoadingDataPandasDataFrame.tsx:60: trailing whitespace.
++          <button 
+app/courses/data-science/components/pandas/LoadingDataPandasDataFrame.tsx:63: trailing whitespace.
++              activeTab === 'stats' 
+app/courses/data-science/components/pandas/LoadingDataPandasDataFrame.tsx:64: trailing whitespace.
++                ? 'border-b-2 border-cyan-500 text-cyan-400 bg-slate-900' 
+app/courses/data-science/components/pandas/LoadingDataPandasDataFrame.tsx:70: trailing whitespace.
++          <button 
+app/courses/data-science/components/pandas/LoadingDataPandasDataFrame.tsx:73: trailing whitespace.
++              activeTab === 'corr' 
+app/courses/data-science/components/pandas/LoadingDataPandasDataFrame.tsx:74: trailing whitespace.
++                ? 'border-b-2 border-purple-500 text-purple-400 bg-slate-900' 
+app/courses/data-science/components/pandas/LoadingDataPandasDataFrame.tsx:80: trailing whitespace.
++          <button 
+app/courses/data-science/components/pandas/LoadingDataPandasDataFrame.tsx:83: trailing whitespace.
++              activeTab === 'groupby' 
+app/courses/data-science/components/pandas/LoadingDataPandasDataFrame.tsx:84: trailing whitespace.
++                ? 'border-b-2 border-amber-500 text-amber-400 bg-slate-900' 
+app/courses/data-science/components/pandas/LoadingDataPandasDataFrame.tsx:94: trailing whitespace.
++          
+app/courses/data-science/components/pandas/ManipulateDataFramePractice.tsx:12: trailing whitespace.
++      
+app/courses/data-science/components/pandas/ManipulateDataFramePractice.tsx:30: trailing whitespace.
++          <button 
+app/courses/data-science/components/pandas/ManipulateDataFramePractice.tsx:33: trailing whitespace.
++              activeTab === 'create' 
+app/courses/data-science/components/pandas/ManipulateDataFramePractice.tsx:34: trailing whitespace.
++                ? 'border-b-2 border-emerald-500 text-emerald-400 bg-slate-900' 
+app/courses/data-science/components/pandas/ManipulateDataFramePractice.tsx:40: trailing whitespace.
++          <button 
+app/courses/data-science/components/pandas/ManipulateDataFramePractice.tsx:43: trailing whitespace.
++              activeTab === 'fillna' 
+app/courses/data-science/components/pandas/ManipulateDataFramePractice.tsx:44: trailing whitespace.
++                ? 'border-b-2 border-cyan-500 text-cyan-400 bg-slate-900' 
+app/courses/data-science/components/pandas/ManipulateDataFramePractice.tsx:50: trailing whitespace.
++          <button 
+app/courses/data-science/components/pandas/ManipulateDataFramePractice.tsx:53: trailing whitespace.
++              activeTab === 'levelup' 
+app/courses/data-science/components/pandas/ManipulateDataFramePractice.tsx:54: trailing whitespace.
++                ? 'border-b-2 border-purple-500 text-purple-400 bg-slate-900' 
+app/courses/data-science/components/pandas/ManipulateDataFramePractice.tsx:60: trailing whitespace.
++          <button 
+app/courses/data-science/components/pandas/ManipulateDataFramePractice.tsx:63: trailing whitespace.
++              activeTab === 'grader' 
+app/courses/data-science/components/pandas/ManipulateDataFramePractice.tsx:64: trailing whitespace.
++                ? 'border-b-2 border-amber-500 text-amber-400 bg-slate-900' 
+app/courses/data-science/components/pandas/ManipulateDataFramePractice.tsx:74: trailing whitespace.
++          
+app/courses/data-science/components/pandas/PandasGlossary.tsx:150: trailing whitespace.
++      
+app/courses/data-science/components/pandas/StockDataMiniProject.tsx:12: trailing whitespace.
++      
+app/courses/data-science/components/pandas/StockDataMiniProject.tsx:50: trailing whitespace.
++          <button 
+app/courses/data-science/components/pandas/StockDataMiniProject.tsx:53: trailing whitespace.
++              activeTab === 'load' 
+app/courses/data-science/components/pandas/StockDataMiniProject.tsx:54: trailing whitespace.
++                ? 'border-b-2 border-emerald-500 text-emerald-400 bg-slate-900' 
+app/courses/data-science/components/pandas/StockDataMiniProject.tsx:60: trailing whitespace.
++          <button 
+app/courses/data-science/components/pandas/StockDataMiniProject.tsx:63: trailing whitespace.
++              activeTab === 'join' 
+app/courses/data-science/components/pandas/StockDataMiniProject.tsx:64: trailing whitespace.
++                ? 'border-b-2 border-cyan-500 text-cyan-400 bg-slate-900' 
+app/courses/data-science/components/pandas/StockDataMiniProject.tsx:70: trailing whitespace.
++          <button 
+app/courses/data-science/components/pandas/StockDataMiniProject.tsx:73: trailing whitespace.
++              activeTab === 'stats' 
+app/courses/data-science/components/pandas/StockDataMiniProject.tsx:74: trailing whitespace.
++                ? 'border-b-2 border-purple-500 text-purple-400 bg-slate-900' 
+app/courses/data-science/components/pandas/StockDataMiniProject.tsx:80: trailing whitespace.
++          <button 
+app/courses/data-science/components/pandas/StockDataMiniProject.tsx:83: trailing whitespace.
++              activeTab === 'rolling' 
+app/courses/data-science/components/pandas/StockDataMiniProject.tsx:84: trailing whitespace.
++                ? 'border-b-2 border-amber-500 text-amber-400 bg-slate-900' 
+app/courses/data-science/components/pandas/StockDataMiniProject.tsx:94: trailing whitespace.
++          

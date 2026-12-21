@@ -40,6 +40,21 @@ import GradientDescentTheCode from './components/second-section/GradientDescentT
 import ImplementingGradientDescent from './components/second-section/ImplementingGradientDescent';
 import MultilayerPerceptrons from './components/second-section/MultilayerPerceptrons';
 import ImplementingBackpropagation from './components/second-section/ImplementingBackpropagation';
+import TestingModels from './components/second-section/TestingModels';
+import OverfittingAndUnderfitting from './components/second-section/OverfittingAndUnderfitting';
+import EarlyStopping from './components/second-section/EarlyStopping';
+import Regularization from './components/second-section/Regularization';
+import Dropout from './components/second-section/Dropout';
+import LocalMinimaRandomRestart from './components/second-section/LocalMinimaRandomRestart';
+import OtherActivationFunctions from './components/second-section/OtherActivationFunctions';
+import BatchVsStochasticGD from './components/second-section/BatchVsStochasticGD';
+import LearningRateDecay from './components/second-section/LearningRateDecay';
+import Momentum from './components/second-section/Momentum';
+// #endregion
+
+// #region third section
+import TensorsInPyTorch from './components/third-section/TensorsInPyTorch';
+import TransferLearning from './components/third-section/TransferLearning';
 // #endregion
 
 export default function DataScienceCoursePage() {
@@ -82,6 +97,23 @@ export default function DataScienceCoursePage() {
     const [isGradImpOpen, setIsGradImpOpen] = useState(false)
     const [isMultLayOpen, setIsMultLayOpen] = useState(false)
     const [isBackImpOpen, setIsBackImpOpen] = useState(false)
+    const [isTestOpen, setIsTestOpen] = useState(false)
+    const [isOverOpen, setIsOverOpen] = useState(false)
+    const [isEarlyOpen, setIsEarlyOpen] = useState(false)
+    const [isReguOpen, setIsReguOpen] = useState(false)
+    const [isDropOpen, setIsDropOpen] = useState(false)
+    const [isLocOpen, setIsLocOpen] = useState(false)
+    const [isOtherOpen, setIsOtherOpen] = useState(false)
+    const [isBatchOpen, setIsBatchOpen] = useState(false)
+    const [isDecayOpen, setIsDecayOpen] = useState(false)
+    const [isMomOpen, setIsMomOpen] = useState(false)
+
+
+    // #endregion
+    // #region Third section
+    const [isThirdOpen, setIsThirdOpen] = useState(false)
+    const [isTensorOpen, setIsTensorOpen] = useState(false)
+    const [isTransferOpen, setIsTransferOpen] = useState(false)
 
     // #endregion
 
@@ -953,7 +985,327 @@ export default function DataScienceCoursePage() {
                                     )}
                                 </div>
 
+                                <div className="bg-slate-900 border border-slate-800 rounded-xl overflow-hidden mt-4">
+                                    <button
+                                        onClick={() => setIsTestOpen(!isTestOpen)}
+                                        className="w-full px-5 py-4 flex items-center justify-between text-left hover:bg-slate-800/40 transition"
+                                    >
+                                        <div className="flex items-center space-x-3">
+                                            <span className="text-emerald-400 font-mono font-bold text-lg">2.6.</span>
+                                            <span className="font-semibold text-white text-lg">Testing</span>
+                                        </div>
+                                        <span className="text-slate-400 text-sm transform transition-transform duration-200"
+                                            style={{ transform: isBackImpOpen ? 'rotate(180deg)' : 'rotate(0deg)' }}
+                                        >
+                                            ▼
+                                        </span>
+                                    </button>
 
+                                    {isTestOpen && (
+
+                                        <div className="px-5 pb-6 pt-2 border-t border-slate-800/60 text-slate-300 text-sm leading-relaxed space-y-4 bg-slate-950/50">
+                                            {/* Instanciamos nuestro nuevo componente aquí */}
+                                            <TestingModels />
+                                        </div>
+                                    )}
+                                </div>
+
+                                <div className="bg-slate-900 border border-slate-800 rounded-xl overflow-hidden mt-4">
+                                    <button
+                                        onClick={() => setIsOverOpen(!isOverOpen)}
+                                        className="w-full px-5 py-4 flex items-center justify-between text-left hover:bg-slate-800/40 transition"
+                                    >
+                                        <div className="flex items-center space-x-3">
+                                            <span className="text-emerald-400 font-mono font-bold text-lg">2.7.</span>
+                                            <span className="font-semibold text-white text-lg">Overfitting and Underfitting</span>
+                                        </div>
+                                        <span className="text-slate-400 text-sm transform transition-transform duration-200"
+                                            style={{ transform: isOverOpen ? 'rotate(180deg)' : 'rotate(0deg)' }}
+                                        >
+                                            ▼
+                                        </span>
+                                    </button>
+
+                                    {isOverOpen && (
+
+                                        <div className="px-5 pb-6 pt-2 border-t border-slate-800/60 text-slate-300 text-sm leading-relaxed space-y-4 bg-slate-950/50">
+                                            {/* Instanciamos nuestro nuevo componente aquí */}
+                                            <OverfittingAndUnderfitting />
+                                        </div>
+                                    )}
+                                </div>
+
+                                <div className="bg-slate-900 border border-slate-800 rounded-xl overflow-hidden mt-4">
+                                    <button
+                                        onClick={() => setIsEarlyOpen(!isEarlyOpen)}
+                                        className="w-full px-5 py-4 flex items-center justify-between text-left hover:bg-slate-800/40 transition"
+                                    >
+                                        <div className="flex items-center space-x-3">
+                                            <span className="text-emerald-400 font-mono font-bold text-lg">2.8.</span>
+                                            <span className="font-semibold text-white text-lg">Early Stopping</span>
+                                        </div>
+                                        <span className="text-slate-400 text-sm transform transition-transform duration-200"
+                                            style={{ transform: isEarlyOpen ? 'rotate(180deg)' : 'rotate(0deg)' }}
+                                        >
+                                            ▼
+                                        </span>
+                                    </button>
+
+                                    {isEarlyOpen && (
+
+                                        <div className="px-5 pb-6 pt-2 border-t border-slate-800/60 text-slate-300 text-sm leading-relaxed space-y-4 bg-slate-950/50">
+                                            {/* Instanciamos nuestro nuevo componente aquí */}
+                                            <EarlyStopping />
+                                        </div>
+                                    )}
+                                </div>
+
+                                <div className="bg-slate-900 border border-slate-800 rounded-xl overflow-hidden mt-4">
+                                    <button
+                                        onClick={() => setIsReguOpen(!isReguOpen)}
+                                        className="w-full px-5 py-4 flex items-center justify-between text-left hover:bg-slate-800/40 transition"
+                                    >
+                                        <div className="flex items-center space-x-3">
+                                            <span className="text-emerald-400 font-mono font-bold text-lg">2.9.</span>
+                                            <span className="font-semibold text-white text-lg">Regularization</span>
+                                        </div>
+                                        <span className="text-slate-400 text-sm transform transition-transform duration-200"
+                                            style={{ transform: isReguOpen ? 'rotate(180deg)' : 'rotate(0deg)' }}
+                                        >
+                                            ▼
+                                        </span>
+                                    </button>
+
+                                    {isReguOpen && (
+
+                                        <div className="px-5 pb-6 pt-2 border-t border-slate-800/60 text-slate-300 text-sm leading-relaxed space-y-4 bg-slate-950/50">
+                                            {/* Instanciamos nuestro nuevo componente aquí */}
+                                            <Regularization />
+                                        </div>
+                                    )}
+                                </div>
+
+                                <div className="bg-slate-900 border border-slate-800 rounded-xl overflow-hidden mt-4">
+                                    <button
+                                        onClick={() => setIsDropOpen(!isDropOpen)}
+                                        className="w-full px-5 py-4 flex items-center justify-between text-left hover:bg-slate-800/40 transition"
+                                    >
+                                        <div className="flex items-center space-x-3">
+                                            <span className="text-emerald-400 font-mono font-bold text-lg">2.10.</span>
+                                            <span className="font-semibold text-white text-lg">Dropout</span>
+                                        </div>
+                                        <span className="text-slate-400 text-sm transform transition-transform duration-200"
+                                            style={{ transform: isDropOpen ? 'rotate(180deg)' : 'rotate(0deg)' }}
+                                        >
+                                            ▼
+                                        </span>
+                                    </button>
+
+                                    {isDropOpen && (
+
+                                        <div className="px-5 pb-6 pt-2 border-t border-slate-800/60 text-slate-300 text-sm leading-relaxed space-y-4 bg-slate-950/50">
+                                            {/* Instanciamos nuestro nuevo componente aquí */}
+                                            <Dropout />
+                                        </div>
+                                    )}
+                                </div>
+
+                                <div className="bg-slate-900 border border-slate-800 rounded-xl overflow-hidden mt-4">
+                                    <button
+                                        onClick={() => setIsLocOpen(!isLocOpen)}
+                                        className="w-full px-5 py-4 flex items-center justify-between text-left hover:bg-slate-800/40 transition"
+                                    >
+                                        <div className="flex items-center space-x-3">
+                                            <span className="text-emerald-400 font-mono font-bold text-lg">2.11.</span>
+                                            <span className="font-semibold text-white text-lg">Local Minima and Random Restart</span>
+                                        </div>
+                                        <span className="text-slate-400 text-sm transform transition-transform duration-200"
+                                            style={{ transform: isLocOpen ? 'rotate(180deg)' : 'rotate(0deg)' }}
+                                        >
+                                            ▼
+                                        </span>
+                                    </button>
+
+                                    {isLocOpen && (
+
+                                        <div className="px-5 pb-6 pt-2 border-t border-slate-800/60 text-slate-300 text-sm leading-relaxed space-y-4 bg-slate-950/50">
+                                            {/* Instanciamos nuestro nuevo componente aquí */}
+                                            <LocalMinimaRandomRestart />
+                                        </div>
+                                    )}
+                                </div>
+
+                                <div className="bg-slate-900 border border-slate-800 rounded-xl overflow-hidden mt-4">
+                                    <button
+                                        onClick={() => setIsOtherOpen(!isOtherOpen)}
+                                        className="w-full px-5 py-4 flex items-center justify-between text-left hover:bg-slate-800/40 transition"
+                                    >
+                                        <div className="flex items-center space-x-3">
+                                            <span className="text-emerald-400 font-mono font-bold text-lg">2.12.</span>
+                                            <span className="font-semibold text-white text-lg">Other Activation Functions</span>
+                                        </div>
+                                        <span className="text-slate-400 text-sm transform transition-transform duration-200"
+                                            style={{ transform: isOtherOpen ? 'rotate(180deg)' : 'rotate(0deg)' }}
+                                        >
+                                            ▼
+                                        </span>
+                                    </button>
+
+                                    {isOtherOpen && (
+
+                                        <div className="px-5 pb-6 pt-2 border-t border-slate-800/60 text-slate-300 text-sm leading-relaxed space-y-4 bg-slate-950/50">
+                                            {/* Instanciamos nuestro nuevo componente aquí */}
+                                            <OtherActivationFunctions />
+                                        </div>
+                                    )}
+                                </div>
+
+                                <div className="bg-slate-900 border border-slate-800 rounded-xl overflow-hidden mt-4">
+                                    <button
+                                        onClick={() => setIsBatchOpen(!isBatchOpen)}
+                                        className="w-full px-5 py-4 flex items-center justify-between text-left hover:bg-slate-800/40 transition"
+                                    >
+                                        <div className="flex items-center space-x-3">
+                                            <span className="text-emerald-400 font-mono font-bold text-lg">2.13.</span>
+                                            <span className="font-semibold text-white text-lg">Batch vs Stochastic Gradient Descent</span>
+                                        </div>
+                                        <span className="text-slate-400 text-sm transform transition-transform duration-200"
+                                            style={{ transform: isBatchOpen ? 'rotate(180deg)' : 'rotate(0deg)' }}
+                                        >
+                                            ▼
+                                        </span>
+                                    </button>
+
+                                    {isBatchOpen && (
+
+                                        <div className="px-5 pb-6 pt-2 border-t border-slate-800/60 text-slate-300 text-sm leading-relaxed space-y-4 bg-slate-950/50">
+                                            {/* Instanciamos nuestro nuevo componente aquí */}
+                                            <BatchVsStochasticGD />
+                                        </div>
+                                    )}
+                                </div>
+
+                                <div className="bg-slate-900 border border-slate-800 rounded-xl overflow-hidden mt-4">
+                                    <button
+                                        onClick={() => setIsDecayOpen(!isDecayOpen)}
+                                        className="w-full px-5 py-4 flex items-center justify-between text-left hover:bg-slate-800/40 transition"
+                                    >
+                                        <div className="flex items-center space-x-3">
+                                            <span className="text-emerald-400 font-mono font-bold text-lg">2.14.</span>
+                                            <span className="font-semibold text-white text-lg">Learning rate decay</span>
+                                        </div>
+                                        <span className="text-slate-400 text-sm transform transition-transform duration-200"
+                                            style={{ transform: isDecayOpen ? 'rotate(180deg)' : 'rotate(0deg)' }}
+                                        >
+                                            ▼
+                                        </span>
+                                    </button>
+
+                                    {isDecayOpen && (
+
+                                        <div className="px-5 pb-6 pt-2 border-t border-slate-800/60 text-slate-300 text-sm leading-relaxed space-y-4 bg-slate-950/50">
+                                            {/* Instanciamos nuestro nuevo componente aquí */}
+                                            <LearningRateDecay />
+                                        </div>
+                                    )}
+                                </div>
+
+                                <div className="bg-slate-900 border border-slate-800 rounded-xl overflow-hidden mt-4">
+                                    <button
+                                        onClick={() => setIsMomOpen(!isMomOpen)}
+                                        className="w-full px-5 py-4 flex items-center justify-between text-left hover:bg-slate-800/40 transition"
+                                    >
+                                        <div className="flex items-center space-x-3">
+                                            <span className="text-emerald-400 font-mono font-bold text-lg">2.15.</span>
+                                            <span className="font-semibold text-white text-lg">Momentum</span>
+                                        </div>
+                                        <span className="text-slate-400 text-sm transform transition-transform duration-200"
+                                            style={{ transform: isMomOpen ? 'rotate(180deg)' : 'rotate(0deg)' }}
+                                        >
+                                            ▼
+                                        </span>
+                                    </button>
+
+                                    {isMomOpen && (
+
+                                        <div className="px-5 pb-6 pt-2 border-t border-slate-800/60 text-slate-300 text-sm leading-relaxed space-y-4 bg-slate-950/50">
+                                            {/* Instanciamos nuestro nuevo componente aquí */}
+                                            <Momentum />
+                                        </div>
+                                    )}
+                                </div>
+                            </div>
+                        )}
+                    </div>
+
+                    <div className="bg-slate-900 border border-slate-800 rounded-2xl shadow-2xl overflow-hidden mb-12">
+                        <button
+                            onClick={() => setIsThirdOpen(!isThirdOpen)}
+                            className="w-full px-6 py-5 flex items-center justify-between text-left bg-slate-900 hover:bg-slate-800/60 transition border-b border-slate-800/80"
+                        >
+                            <div className="flex items-center space-x-4">
+                                <div className="w-10 h-10 rounded-full bg-emerald-500/10 text-emerald-400 border border-emerald-500/30 flex items-center justify-center font-mono text-base font-bold">
+                                    3
+                                </div>
+                                <span className="text-xl font-bold text-white tracking-tight">Deep Learning with PyTorch</span>
+                            </div>
+                            <span
+                                className="text-slate-400 text-sm transform transition-transform duration-200"
+                                style={{ transform: isThirdOpen ? 'rotate(180deg)' : 'rotate(0deg)' }}
+                            >
+                                ▼
+                            </span>
+                        </button>
+
+                        {isThirdOpen && (
+                            <div className="p-6 space-y-6 bg-slate-950/40">
+                                <div className="bg-slate-900 border border-slate-800 rounded-xl overflow-hidden mt-4">
+                                    <button
+                                        onClick={() => setIsTensorOpen(!isTensorOpen)}
+                                        className="w-full px-5 py-4 flex items-center justify-between text-left hover:bg-slate-800/40 transition"
+                                    >
+                                        <div className="flex items-center space-x-3">
+                                            <span className="text-emerald-400 font-mono font-bold text-lg">3.1.</span>
+                                            <span className="font-semibold text-white text-lg">Tensors</span>
+                                        </div>
+                                        <span className="text-slate-400 text-sm transform transition-transform duration-200"
+                                            style={{ transform: isTensorOpen ? 'rotate(180deg)' : 'rotate(0deg)' }}
+                                        >
+                                            ▼
+                                        </span>
+                                    </button>
+
+                                    {isTensorOpen && (
+
+                                        <div className="px-5 pb-6 pt-2 border-t border-slate-800/60 text-slate-300 text-sm leading-relaxed space-y-4 bg-slate-950/50">
+                                            <TensorsInPyTorch />
+                                        </div>
+                                    )}
+                                </div>
+
+                                <div className="bg-slate-900 border border-slate-800 rounded-xl overflow-hidden mt-4">
+                                    <button
+                                        onClick={() => setIsTransferOpen(!isTransferOpen)}
+                                        className="w-full px-5 py-4 flex items-center justify-between text-left hover:bg-slate-800/40 transition"
+                                    >
+                                        <div className="flex items-center space-x-3">
+                                            <span className="text-emerald-400 font-mono font-bold text-lg">3.2.</span>
+                                            <span className="font-semibold text-white text-lg">Transfer Learning</span>
+                                        </div>
+                                        <span className="text-slate-400 text-sm transform transition-transform duration-200"
+                                            style={{ transform: isTransferOpen ? 'rotate(180deg)' : 'rotate(0deg)' }}
+                                        >
+                                            ▼
+                                        </span>
+                                    </button>
+
+                                    {isTransferOpen && (
+
+                                        <div className="px-5 pb-6 pt-2 border-t border-slate-800/60 text-slate-300 text-sm leading-relaxed space-y-4 bg-slate-950/50">
+                                            <TransferLearning />
+                                        </div>
+                                    )}
+                                </div>
                             </div>
                         )}
                     </div>
